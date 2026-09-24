@@ -25,6 +25,7 @@ displayURL="https://github.com/squid233/portable-villager" #optional
 
 # A file name (in the root of the mod JAR) containing a logo for display
 logoFile="assets/portable_villager/icon.png" #optional
+iconFile="assets/portable_villager/icon.png"
 
 # A text field displayed in the mod UI
 #credits="" #optional
