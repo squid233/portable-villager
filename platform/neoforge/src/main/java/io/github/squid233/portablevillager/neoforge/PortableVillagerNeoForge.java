@@ -19,7 +19,7 @@ public class PortableVillagerNeoForge {
     }
 
     @SubscribeEvent
-    public static void onEntityInteract(PlayerInteractEvent.EntityInteractSpecific event) {
+    public static void onEntityInteract(PlayerInteractEvent.EntityInteract event) {
         event.setCancellationResult(PVCommon.onPickVillager(
             event.getEntity(),
             event.getTarget(),
